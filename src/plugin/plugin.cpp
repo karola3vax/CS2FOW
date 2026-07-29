@@ -145,6 +145,7 @@ CConVar<float> cs2fow_he_clear_radius_units("cs2fow_he_clear_radius_units", FCVA
 CConVar<float> cs2fow_he_clear_seconds("cs2fow_he_clear_seconds", FCVAR_NONE, "HE-cleared smoke channel duration", 2.5f,
 	true, 0.0f, true, 10.0f, on_cs2fow_float_changed);
 CConVar<bool> cs2fow_filter_teammates("cs2fow_filter_teammates", FCVAR_NONE, "Apply visibility filtering to teammates", false, on_cs2fow_enable_changed);
+CConVar<bool> cs2fow_filter_sounds("cs2fow_filter_sounds", FCVAR_NONE, "Apply visibility filtering to audio (Sound ESP)", false, on_cs2fow_enable_changed);
 CConVar<int> cs2fow_update_interval_ms("cs2fow_update_interval_ms", FCVAR_NONE, "Visibility worker update interval", 1, true, 1, true, 100);
 CConVar<int> cs2fow_worker_threads("cs2fow_worker_threads", FCVAR_NONE, "Visibility worker thread count (applies on map activation)", 2, true, 1, true, 4);
 CConVar<float> cs2fow_shoulder_base_units("cs2fow_shoulder_base_units", FCVAR_NONE, "Minimum sideways shoulder origin distance", 48.0f, true, 0.0f, true, 256.0f);
@@ -1023,3 +1024,25 @@ CEntityIdentity *CEntitySystem::GetEntityIdentity(const CEntityHandle &handle)
 }
 
 PLUGIN_EXPOSE(cs2fow::plugin, cs2fow::g_plugin);
+
+
+// [CS2FOW Sound Filter Placeholder]
+// Note: This requires proper Metamod:Source hooking macros and gamedata.
+void plugin::hook_emit_sound(IRecipientFilter &filter, int iEntIndex, const char *sample, float volume, float attenuation)
+{
+    if (!cs2fow_filter_sounds.GetBool()) {
+        return; // MRES_IGNORED in real hook
+    }
+
+    // Placeholder logic for sound filtering
+    // CPlayerSlot sourceSlot = g_pEntitySystem->GetPlayerSlot(iEntIndex);
+    // if (sourceSlot.Get() == -1) return;
+    // 
+    // for (int i = 0; i < filter.GetRecipientCount(); i++) {
+    //     CPlayerSlot destSlot = filter.GetRecipientIndex(i);
+    //     if (!worker_.CanClientSeeTarget(destSlot, sourceSlot)) {
+    //         filter.RemoveRecipient(destSlot);
+    //     }
+    // }
+}
+

@@ -191,6 +191,7 @@ public:
 	void hook_check_transmit(CCheckTransmitInfo **infos, int count, CBitVec<MAX_EDICTS> &, CBitVec<MAX_EDICTS> &,
 		const Entity2Networkable_t **, const uint16 *, int);
 	int hook_load_events_from_file(const char *filename, bool search_all);
+	void hook_emit_sound(IRecipientFilter &filter, int iEntIndex, const char *sample, float volume, float attenuation);
 	void FireGameEvent(IGameEvent *event) override;
 	void print_status() const;
 	void print_entities(int edict);
@@ -312,6 +313,7 @@ extern CConVar<bool> cs2fow_smoke_occlusion;
 extern CConVar<float> cs2fow_he_clear_radius_units;
 extern CConVar<float> cs2fow_he_clear_seconds;
 extern CConVar<bool> cs2fow_filter_teammates;
+extern CConVar<bool> cs2fow_filter_sounds;
 extern CConVar<int> cs2fow_update_interval_ms;
 extern CConVar<int> cs2fow_worker_threads;
 extern CConVar<float> cs2fow_shoulder_base_units;
