@@ -3,7 +3,7 @@ Generated map data
 
 CS2FOW `.bvh8` files and matching JSON bake reports are derived from
 Counter-Strike 2 game data. They are runtime assets for CS2FOW, but they are not
-licensed under the project MIT license.
+licensed under the project license (GNU AGPL-3.0).
 
 Each bake is valid only for the map resource CRC and source size recorded in its
 JSON report and `.bvh8` header. If Valve updates a map resource, CS2FOW rejects

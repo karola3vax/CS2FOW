@@ -18,7 +18,7 @@
 ### A server-side anti-wallhack for Counter-Strike 2 community servers.
 
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-5c7cfa?style=for-the-badge)](#install)
-[![License](https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-2ea44f?style=for-the-badge)](LICENSE)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support_Development-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=000000)](https://buymeacoffee.com/karola3vax)
 
 **A wallhack can't show a player your server never sent.**
@@ -135,4 +135,4 @@ If CS2FOW helped your server, you can support my work at [buymeacoffee.com/karol
 
 ## License
 
-This legacy version is open source under the [MIT license](LICENSE). Map files it generates come from Counter-Strike 2 game data; see [DATA_NOTICE](DATA_NOTICE). Libraries it uses keep their own licenses; see [third-party notices](THIRD_PARTY_NOTICES).
+This legacy version is open source under the [GNU AGPL-3.0 license](LICENSE), with an attribution term; see [NOTICE](NOTICE). Versions up to commit d1ccc98 (2026-10-06) were released under the MIT license. Map files it generates come from Counter-Strike 2 game data; see [DATA_NOTICE](DATA_NOTICE). Libraries it uses keep their own licenses; see [third-party notices](THIRD_PARTY_NOTICES).

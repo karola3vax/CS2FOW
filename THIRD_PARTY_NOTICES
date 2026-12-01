@@ -34,5 +34,5 @@ network_connection.pb.h is generated from Valve's HL2SDK protocol definition
 and is included only to compile the public engine interface declarations.
 
 Generated .bvh8 map data is derived from Counter-Strike 2 game data and is
-not licensed under the CS2FOW MIT license. Distribution requires compliance
+not licensed under the CS2FOW license (GNU AGPL-3.0). Distribution requires compliance
 with Valve's applicable terms.
