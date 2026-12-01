@@ -8,7 +8,7 @@
 
 [![Status](https://img.shields.io/badge/status-legacy-d29922?style=flat-square)](https://karola3vax.com)
 [![Version](https://img.shields.io/badge/version-0.3.6-5c7cfa?style=flat-square)](https://github.com/karola3vax/CS2FOW/releases)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-5c7cfa?style=flat-square)](#-installation)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-5c7cfa?style=flat-square)](#installation)
 [![Metamod](https://img.shields.io/badge/Metamod%3ASource-2.x-5c7cfa?style=flat-square)](https://www.sourcemm.net/)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-2ea44f?style=flat-square)](LICENSE)
 
@@ -39,20 +39,20 @@ Thank you to everyone who starred, tested, reported bugs and believed in this pr
 
 </details>
 
-## 📑 Contents
+## Contents
 
-- [Overview](#-overview)
-- [What it protects](#-what-it-protects)
-- [Showcase](#-showcase)
-- [How it works](#-how-it-works)
-- [Installation](#-installation)
-- [Configuration](#-configuration)
-- [Console commands](#-console-commands)
-- [Troubleshooting](#-troubleshooting)
-- [Credits](#-credits)
-- [License](#-license)
+- [Overview](#overview)
+- [What it protects](#what-it-protects)
+- [Showcase](#showcase)
+- [How it works](#how-it-works)
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Console commands](#console-commands)
+- [Troubleshooting](#troubleshooting)
+- [Credits](#credits)
+- [License](#license)
 
-## 🔎 Overview
+## Overview
 
 A wallhack works because the server tells every player where all enemies are, even the ones behind walls. **CS2FOW stops that.** When a wall or a smoke fully hides an enemy from you, your server simply doesn't send you their position, so the cheat has nothing to draw. The moment the enemy could actually be seen, they're sent again as normal.
 
@@ -63,19 +63,19 @@ A wallhack works because the server tells every player where all enemies are, ev
 | **Any map** | Official, custom and Workshop maps are prepared automatically. |
 | **Fail-open** | If CS2FOW is ever unsure, it shows the player rather than risk hiding someone who should be visible. |
 
-## 🔒 What it protects
+## What it protects
 
 | Protected | Unchanged |
 | --- | --- |
-| ✅ Enemies fully hidden behind **walls** | 🔊 Footsteps and gunshots still play |
-| ✅ Enemies hidden behind **smoke** | 🔫 Wallbangs through cover still work |
-| ✅ **HE grenades** briefly open a gap through smoke, like in the game | 💣 Bomb, dropped weapons, grenades and fire stay visible |
-| ✅ The hidden player's **weapons and gloves** | 👥 Teammates, spectators and dead players see everything |
+| Enemies fully hidden behind **walls** | Footsteps and gunshots still play |
+| Enemies hidden behind **smoke** | Wallbangs through cover still work |
+| **HE grenades** briefly open a gap through smoke, like in the game | Bomb, dropped weapons, grenades and fire stay visible |
+| The hidden player's **weapons and gloves** | Teammates, spectators and dead players see everything |
 
 > [!NOTE]
 > Doors and breakable objects don't block sight yet. No tool stops every kind of cheating; CS2FOW removes what wallhacks need most, the live position of enemies you can't see.
 
-## 🎬 Showcase
+## Showcase
 
 <table>
 <tr>
@@ -92,7 +92,7 @@ A wallhack works because the server tells every player where all enemies are, ev
 </tr>
 </table>
 
-## 🧠 How it works
+## How it works
 
 <img src="docs/scan_cbbl.png" align="right" width="360" alt="A baked 3D copy of Cobblestone's walls">
 
@@ -103,7 +103,7 @@ A wallhack works because the server tells every player where all enemies are, ev
 
 <br clear="right">
 
-## 📦 Installation
+## Installation
 
 **Requirements:** a Windows or Linux CS2 dedicated server with [Metamod:Source](https://www.sourcemm.net/) 2.x, on a CPU with AVX support (almost every modern CPU has it).
 
@@ -115,7 +115,7 @@ A wallhack works because the server tells every player where all enemies are, ev
 > [!WARNING]
 > This legacy version receives no updates. After a CS2 update it may switch itself off on purpose.
 
-## 📝 Configuration
+## Configuration
 
 All settings live in `cfg/cs2fow.cfg`, and every option is explained there. Run `cs2fow_reload` after a change. Keep the file's last line (`cs2fow_config_loaded`) where it is.
 
@@ -127,7 +127,7 @@ All settings live in `cfg/cs2fow.cfg`, and every option is explained there. Run 
 | `cs2fow_filter_teammates` | Also hide teammates behind walls (off by default). Free-for-all modes are handled automatically. |
 | `cs2fow_visibility_hold_ms` | Keeps a player visible for about a second after being seen, so they don't flicker. |
 
-## 💻 Console commands
+## Console commands
 
 | Command | Description |
 | --- | --- |
@@ -138,7 +138,7 @@ All settings live in `cfg/cs2fow.cfg`, and every option is explained there. Run 
 | `cs2fow_check_update` | Checks for an update now. |
 | `cs2fow_help` | Lists all administrator commands. |
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 <details>
 <summary><b>Status says AVX is missing</b></summary>
@@ -162,7 +162,7 @@ chmod +x game/csgo/tools/vrf/linux64/Source2Viewer-CLI
 CS2 has updated and this legacy version doesn't know the new game files. It stays off on purpose, so nobody is hidden incorrectly.
 </details>
 
-## 🤝 Credits
+## Credits
 
 **CS2FOW is created and maintained by [karola3vax](https://github.com/karola3vax).**
 
@@ -179,7 +179,7 @@ See [NOTICE](NOTICE), [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES) and [DATA_NOTIC
 <br><br>
 </div>
 
-## 📄 License
+## License
 
 CS2FOW is free software under the [GNU AGPL-3.0](LICENSE), with an attribution term under section 7(b): any copy, fork or derived work must keep the copyright notices, the [NOTICE](NOTICE) file and the credit **"CS2FOW by karola3vax"**. Versions published before 2026-12-02 were released under the MIT license. Generated map data comes from Counter-Strike 2 game data; see [DATA_NOTICE](DATA_NOTICE). Third-party components keep their own licenses.
 
