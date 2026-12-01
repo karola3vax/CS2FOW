@@ -181,7 +181,7 @@ See [NOTICE](NOTICE), [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES) and [DATA_NOTIC
 
 ## 📄 License
 
-CS2FOW is free software under the [GNU AGPL-3.0](LICENSE), with an attribution term under section 7(b): any copy, fork or derived work must keep the copyright notices, the [NOTICE](NOTICE) file and the credit **"CS2FOW by karola3vax"**. Versions up to commit `d1ccc98` (2026-10-06) were released under the MIT license. Generated map data comes from Counter-Strike 2 game data; see [DATA_NOTICE](DATA_NOTICE). Third-party components keep their own licenses.
+CS2FOW is free software under the [GNU AGPL-3.0](LICENSE), with an attribution term under section 7(b): any copy, fork or derived work must keep the copyright notices, the [NOTICE](NOTICE) file and the credit **"CS2FOW by karola3vax"**. Versions published before 2026-12-02 were released under the MIT license. Generated map data comes from Counter-Strike 2 game data; see [DATA_NOTICE](DATA_NOTICE). Third-party components keep their own licenses.
 
 ---
 
